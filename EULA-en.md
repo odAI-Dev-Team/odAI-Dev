@@ -1,6 +1,6 @@
 # End User License Agreement (EULA) – odAI
 
-Last updated: 13 December 2026
+Last updated: 22 December 2026
 
 This license agreement is between you and Alexander Wolpert, Teisnacher Str. 10, 10318 Berlin, Germany, email odAIDevTeam@icloud.com (“licensor”, “we”). It governs the use of odAI Pro, odAI for iPhone and iPad, odAI for Apple Watch, Apple Vision Pro and Apple TV, odAI Node and all related updates and documentation (together, the “Software”), to the extent you obtain them directly from us, for example via our website or GitHub. Section 11.3 applies to versions obtained via the App Store or TestFlight. You can read and save this version on our website before downloading and at any time in the app under “About odAI”. By agreeing in the installer, you enter into this agreement. If an organization deploys the Software via device management (MDM), it accepts this agreement for its devices by deploying it (section 1.2).
 
@@ -8,9 +8,11 @@ This license agreement is between you and Alexander Wolpert, Teisnacher Str. 10,
 
 1.1 We grant you a non-exclusive, non-transferable and non-sublicensable right to install and use the Software on devices you own or control, for personal and professional purposes.
 
-1.2 If you use the Software for an organization (for example a company, a school or an association), you may install it on that organization’s devices and let its employees, students or members use it, including via mobile device management (MDM). You are responsible for these people complying with this agreement.
+1.2 If you use the Software for an organization (for example a company, a school or an association), you may install it on that organization’s devices and let its employees, students or members use it, including via mobile device management (MDM). You make these people aware of this agreement. You are liable for their breaches as for your own, to the extent you are responsible for them.
 
 1.3 The Software is licensed, not sold. All rights not expressly granted to you remain with us.
+
+1.4 If you are under 18, you need your parents’ consent. If children use odAI in the family or at school, the parents or the school enter into this agreement and are responsible for setting Parental Controls and the age level appropriately.
 
 ## 2. What is not allowed
 
@@ -30,7 +32,7 @@ Your statutory rights under sections 69d and 69e of the German Copyright Act (fo
 
 3.2 For paid services, the billing terms of the provider or your organization apply. We have no influence on the availability, prices or content of these services.
 
-3.3 Models you download come with their own licenses. Check them before you use a model, especially for professional purposes.
+3.3 Models you download come with their own licenses. Check them before you use a model, especially for professional purposes. odAI shows the license before downloading and under “About odAI”. Some models are also subject to the maker's usage policies, such as Meta's Acceptable Use Policy for Llama and Google's Prohibited Use Policy for Gemma. You agree to comply with these policies. If you further train a model in the Model Workshop and pass it on, the obligations of its license apply to you as well; for example, the name of a further-trained Llama model must begin with “Llama”.
 
 ## 4. AI output
 
@@ -42,6 +44,8 @@ Your statutory rights under sections 69d and 69e of the German Copyright Act (fo
 
 4.4 As between you and us, output you create with the Software belongs to you. We claim no rights to it.
 
+4.5 odAI is a general-purpose AI assistant. The Software is not intended to make decisions about people or to substantially prepare such decisions, for example on grades and exams, job applications and personnel matters, credit, insurance, public benefits, law enforcement or medical diagnosis and treatment. It must not be used for practices prohibited by Article 5 of the AI Act (Regulation (EU) 2024/1689). If you use odAI for such purposes, you do so on your own responsibility and take on the obligations the law attaches to it.
+
 ## 5. Your data
 
 We receive no chats, files or usage data from the Software. Exceptions are crash reports and feedback that Apple provides to us if you allow it or join the TestFlight beta, and anything you send us yourself. Details are in the privacy policy. Content is stored on your devices, in your iCloud account or on your organization’s odAI Node. Requests to cloud services go to the provider you or your organization choose. You obtain the consent of everyone involved before recording conversations. If you run an odAI Node for others, you are responsible for the data processed there.
@@ -52,7 +56,7 @@ Pre-release versions (for example beta or preview features) are for testing. The
 
 ## 7. Updates and open source
 
-7.1 We may provide updates but are not obliged to, unless the law requires otherwise. Statutory update obligations towards consumers remain unaffected.
+7.1 We provide security updates for the current version for as long as we offer odAI. We are not obliged to provide new features. Statutory update obligations remain unaffected.
 
 7.2 The Software contains open-source components. Their own licenses apply; you find their texts and notices in the app under “About odAI” (in odAI Node under “About odAI Node”). This agreement does not limit any rights under those licenses.
 
@@ -64,11 +68,11 @@ Statutory rules on defects and updates apply. If the Software is provided free o
 
 9.1 We are liable without limitation for intent and gross negligence, for injury to life, body or health, under the German Product Liability Act, to the extent of a guarantee we have given, and where mandatory law requires.
 
-9.2 For slight negligence, we are only liable if we breach an essential obligation that makes the use of the Software possible in the first place and on which you may rely. In that case, liability is limited to the foreseeable damage typical for this type of contract.
+9.2 For slight negligence, we are only liable if we breach an essential contractual obligation, meaning an obligation whose fulfilment makes the proper performance of the contract possible in the first place and on whose compliance you may regularly rely. In that case, liability is limited to the foreseeable damage typical for this type of contract.
 
 9.3 If the Software is provided free of charge, we are, in deviation from 9.2, only liable for intent and gross negligence and in the other cases of 9.1.
 
-9.4 Third-party services, models and tools (section 3) are not our service. If you adopted or approved AI output or actions without reasonable review of your own, this is taken into account as contributory fault (section 254 of the German Civil Code).
+9.4 Third-party services, models and tools (section 3) are not our service. If you adopted or approved AI output or actions without reasonable review of your own, this may have to be taken into account as contributory fault (section 254 of the German Civil Code).
 
 ## 10. Term and termination
 
@@ -80,7 +84,7 @@ This agreement runs for an indefinite period. You can end it at any time by dele
 
 11.2 If you are a merchant, a legal entity under public law or a special fund under public law, the place of jurisdiction is Berlin, to the extent permitted by law.
 
-11.3 For versions obtained via the App Store or TestFlight, Apple’s Licensed Application End User License Agreement applies, and for TestFlight additionally Apple’s TestFlight terms. Sections 3 to 6 of this agreement also describe how the Software works there.
+11.3 This agreement also applies to versions obtained via the App Store or TestFlight. In addition: the agreement is concluded between you and us only, not with Apple. Apple is not responsible for the Software, its maintenance or defects and has no obligation to provide support. Claims relating to the Software, including product liability, consumer protection or infringement of third-party rights, are to be directed against us. You use the Software only on Apple devices that you own or control, as permitted by the App Store Usage Rules. Apple and its subsidiaries are third-party beneficiaries of this agreement and may enforce it against you. For TestFlight, Apple’s TestFlight terms apply additionally.
 
 11.4 If any provision is invalid, the remaining provisions remain valid.
 
