@@ -1,6 +1,6 @@
 # End User License Agreement (EULA) – odAI
 
-Last updated: 22 December 2026
+Last updated: 29 December 2026
 
 This license agreement is between you and Alexander Wolpert, Teisnacher Str. 10, 10318 Berlin, Germany, email odAIDevTeam@icloud.com (“licensor”, “we”). It governs the use of odAI Pro, odAI for iPhone and iPad, odAI for Apple Watch, Apple Vision Pro and Apple TV, odAI Node and all related updates and documentation (together, the “Software”), to the extent you obtain them directly from us, for example via our website or GitHub. Section 11.3 applies to versions obtained via the App Store or TestFlight. You can read and save this version on our website before downloading and at any time in the app under “About odAI”. By agreeing in the installer, you enter into this agreement. If an organization deploys the Software via device management (MDM), it accepts this agreement for its devices by deploying it (section 1.2).
 
@@ -33,6 +33,8 @@ Your statutory rights under sections 69d and 69e of the German Copyright Act (fo
 3.2 For paid services, the billing terms of the provider or your organization apply. We have no influence on the availability, prices or content of these services.
 
 3.3 Models you download come with their own licenses. Check them before you use a model, especially for professional purposes. odAI shows the license before downloading and under “About odAI”. Some models are also subject to the maker's usage policies, such as Meta's Acceptable Use Policy for Llama and Google's Prohibited Use Policy for Gemma. You agree to comply with these policies. If you further train a model in the Model Workshop and pass it on, the obligations of its license apply to you as well; for example, the name of a further-trained Llama model must begin with “Llama”.
+
+3.4 Modules from the gallery. Other publishers also offer modules in the module gallery. The module shows who its publisher is and which license applies. Modules from other publishers are not part of the Software and not our service. We look at every module before it enters the gallery. This is not a guarantee that it is free of defects or gives correct information. We may block a module if it puts your security or data at risk, breaks the law or the gallery rules, or if an authority or court requires it. Once odAI has loaded the current block list, it also switches off a blocked module on your devices. Your entries are kept. Your statutory rights remain unaffected.
 
 ## 4. AI output
 

@@ -1,6 +1,6 @@
 # Lizenzvereinbarung für Endnutzer (EULA) – odAI
 
-Stand: 22. Dezember 2026
+Stand: 29. Dezember 2026
 
 Diese Lizenzvereinbarung gilt zwischen dir und Alexander Wolpert, Teisnacher Str. 10, 10318 Berlin, Deutschland, E-Mail odAIDevTeam@icloud.com („Lizenzgeber“, „wir“). Sie regelt die Nutzung von odAI Pro, odAI für iPhone und iPad, odAI für Apple Watch, Apple Vision Pro und Apple TV, odAI Node sowie aller zugehörigen Updates und Unterlagen (zusammen „Software“), soweit du sie direkt von uns beziehst, etwa über unsere Website oder GitHub. Für über den App Store oder TestFlight bezogene Versionen gilt Ziffer 11.3. Du kannst diese Fassung vor dem Download auf unserer Website und jederzeit in der App unter „Über odAI“ lesen und speichern. Mit deiner Zustimmung im Installationsprogramm schließt du diese Vereinbarung. Verteilt eine Organisation die Software per Geräteverwaltung (MDM), nimmt sie die Vereinbarung mit der Verteilung für ihre Geräte an (Ziffer 1.2).
 
@@ -33,6 +33,8 @@ Deine gesetzlichen Befugnisse nach §§ 69d und 69e UrhG (zum Beispiel Sicherung
 3.2 Für kostenpflichtige Dienste gelten die Abrechnungsbedingungen des Anbieters oder deiner Organisation. Wir haben keinen Einfluss auf Verfügbarkeit, Preise oder Inhalte dieser Dienste.
 
 3.3 Lädst du Modelle herunter, gelten deren eigene Lizenzen. Prüfe sie, bevor du ein Modell nutzt, besonders für berufliche Zwecke. odAI zeigt die Lizenz vor dem Laden und unter „Über odAI“. Für manche Modelle gelten zusätzlich Nutzungsrichtlinien des Herstellers, etwa für Llama die Acceptable Use Policy von Meta und für Gemma die Prohibited Use Policy von Google. Du verpflichtest dich, diese Richtlinien einzuhalten. Trainierst du in der Modell-Werkstatt ein Modell weiter und gibst es weiter, gelten die Pflichten seiner Lizenz auch für dich; ein weitertrainiertes Llama-Modell muss zum Beispiel mit „Llama“ beginnen.
+
+3.4 Module aus der Galerie. In der Module-Galerie bieten auch andere Herausgeber Module an. Wer der Herausgeber ist und welche Lizenz gilt, steht beim Modul. Module anderer Herausgeber sind nicht Teil der Software und nicht unsere Leistung. Wir sehen jedes Modul an, bevor es in die Galerie kommt. Das ist keine Garantie, dass es fehlerfrei ist oder richtige Auskünfte gibt. Wir dürfen ein Modul sperren, wenn es deine Sicherheit oder deine Daten gefährdet, gegen Gesetze oder die Regeln der Galerie verstößt oder eine Behörde oder ein Gericht es verlangt. Sobald odAI die aktuelle Sperrliste geladen hat, schaltet es ein gesperrtes Modul auch auf deinen Geräten ab. Deine Einträge bleiben erhalten. Deine gesetzlichen Rechte bleiben unberührt.
 
 ## 4. KI-Ergebnisse
 
